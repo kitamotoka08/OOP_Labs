@@ -6,4 +6,5 @@
   <Project Path="../../RGROOP/RGROOP.vcxproj" Id="b986eedc-e3d6-403f-b735-c877f9443919" />
   <Project Path="Lab1/Lab1.vcxproj" Id="04553ecd-11cf-4cf9-99c0-f55b50c58647" />
   <Project Path="Lab2/Lab2.vcxproj" Id="bb9817e3-d274-4b92-b01f-3c808df541d5" />
+  <Project Path="Lab3OOP/Lab3OOP.vcxproj" Id="a58e5d4d-7308-4fab-a952-d988e65c82b2" />
 </Solution>
