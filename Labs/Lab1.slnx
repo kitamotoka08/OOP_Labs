@@ -7,4 +7,5 @@
   <Project Path="Lab1/Lab1.vcxproj" Id="04553ecd-11cf-4cf9-99c0-f55b50c58647" />
   <Project Path="Lab2/Lab2.vcxproj" Id="bb9817e3-d274-4b92-b01f-3c808df541d5" />
   <Project Path="Lab3OOP/Lab3OOP.vcxproj" Id="a58e5d4d-7308-4fab-a952-d988e65c82b2" />
+  <Project Path="Lab4/Lab4.vcxproj" Id="2c1b6339-0042-48cc-a037-54b02488de4a" />
 </Solution>
