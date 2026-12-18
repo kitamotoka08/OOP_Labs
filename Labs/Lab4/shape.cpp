@@ -1,4 +1,4 @@
-#include "Shape.h"
+#include "shape.h"
 #include <cstdlib>
 
 void PointShape::Show(HDC hdc) const {
