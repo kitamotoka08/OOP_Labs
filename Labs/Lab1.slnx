@@ -3,6 +3,11 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
+  <Folder Name="/Lab6System/">
+    <Project Path="Lab6/Lab6.vcxproj" Id="30f6676a-6fc2-4d0c-aec7-c87d113ab93f" />
+    <Project Path="Object2/Object2.vcxproj" Id="af2193f8-eed7-4e65-9c7f-38af8bd6157f" />
+    <Project Path="Object3/Object3.vcxproj" Id="85c8e7ff-33b3-40ad-a33b-360c455915c1" />
+  </Folder>
   <Project Path="../../RGROOP/RGROOP.vcxproj" Id="b986eedc-e3d6-403f-b735-c877f9443919" />
   <Project Path="Lab1/Lab1.vcxproj" Id="04553ecd-11cf-4cf9-99c0-f55b50c58647" />
   <Project Path="Lab2/Lab2.vcxproj" Id="bb9817e3-d274-4b92-b01f-3c808df541d5" />
